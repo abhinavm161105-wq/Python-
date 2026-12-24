@@ -45,6 +45,8 @@ a,b,c,d = 4,5,'mishra','True' # you can store keywords in varible butwill not st
 print(d)
 #Identifiers ---> names given to varible,function,classes,module....
 #they also follow the rules of variables.....
+x,y,z = 1,2,3
+print(x,y,z)
 
 
 
