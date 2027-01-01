@@ -42,7 +42,7 @@
 #e = tuple(g)
 #print(e)
 #print(type(e))
-'''
+
 #Mapping objects(Dictinoaries) --> Ordered,mutable,collection, we have key value
 #pairs
 user = {'id':'2023002082',
@@ -55,10 +55,18 @@ user = {'id':'2023002082',
 #print(user['batch'],user['place'])
 
 # type casting for dictionary --->tuple,str,list,bool,set,frozenset
-a = list(user)
-print(type(a))
-print(a)
-'''
+#a = list(user)
+#print(type(a))
+#print(a)
+#b = tuple(user)
+#print(b)
+#c = str(user)
+#d = bool(user)
+#print(d)
+#e = set(user)
+#print(e)
+#f = frozenset(user)
+#print(f)
 # Operatos-->Opearators perform Operations over operands
 #arthmetic Operators ---> /(float division), //(flooring divison), %(modulus),
 #,**(exponential)
@@ -68,11 +76,11 @@ print(a)
 #Identity operators---> is,is not
 #membership operators---> in,not in
 #Bitwise Operator
-price = 44
-quantity = 2
-print(price/2)
-print(price//2)
-print(quantity ** 2)
+#price = 44
+#quantity = 2
+#print(price/2)
+#print(price//2)
+#print(quantity ** 2)
 
 
 
