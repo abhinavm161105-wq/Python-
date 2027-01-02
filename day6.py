@@ -45,8 +45,57 @@
 #b = int(input("Enter second number"))
 #c = complex(a*b)
 #print(c)
-              
 
+#price =300 ,dicount =10, tax = 5 what is final price
+#price = float(input())
+#discount = float(input())
+#tax = float(input())
+#discount = (100- discount)/100
+#tax = (100 + tax)/100
+#last_secound = price * discount
+#final_price = last_secound * tax
+#print(final_price)
+# age,integer,marks
+
+# mutiple integer input
+#age,score,marks = map(int,input().split()) #space separated values
+#print(age)
+#print(score)
+#print(marks)
+#age,score,marks = map(int,input().split(',')) # comma separated values
+#print(age)
+#print(score)
+#print(marks)
+#student,marks = map(str,input().split(','))
+#print(student,marks)
+#marks = list(map(str,input().split()))
+#print(marks)
+#marks = list(map(int,input().split()))
+#print(marks)
+#Identity Operator
+
+#IDENTITY OPERATORS-->these operators will help us to verify the identity of an
+#object -->refer memory location
+# is , is not ---> id()
+#a = 25
+#b = 25
+#print(id(a))
+#print(id(b))
+#print(a is b)
+#a = [1,2,3]
+#b = a
+#print(id(a))
+#print(id(b))
+#c = [1,2,3]
+#print(id(a)) 
+#print(id(c))
+#print(a is c)  # as we can see that in a memory we are allocating the list of
+#[1,2,3] and for c the literals are same(values are same) but c is storing the
+# memory as another id that is why when we compare the memory allocation of
+# a and c we get the different id
+
+# Bitwise Operator:perform bitwise operation
+# &,|,^ 
 
 
 
